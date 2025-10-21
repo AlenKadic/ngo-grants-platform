@@ -1,0 +1,122 @@
+{
+  "version": "1.0.0",
+  "sections": [
+    {
+      "key": "org_overview",
+      "label": "Organization Overview",
+      "enabled": true,
+      "fields": [
+        {
+          "key": "mission",
+          "type": "textarea",
+          "label": "Mission",
+          "enabled": true,
+          "required": true
+        },
+        {
+          "key": "years_active",
+          "type": "number",
+          "label": "Years active",
+          "enabled": true,
+          "required": false,
+          "min": 0
+        }
+      ]
+    },
+    {
+      "key": "workplan",
+      "label": "Workplan",
+      "enabled": true,
+      "fields": [
+        {
+          "key": "objectives",
+          "type": "textarea",
+          "label": "Objectives",
+          "enabled": true,
+          "required": true
+        },
+        {
+          "key": "activities",
+          "type": "textarea",
+          "label": "Activities",
+          "enabled": true,
+          "required": true
+        },
+        {
+          "key": "timeline",
+          "type": "textarea",
+          "label": "Timeline",
+          "enabled": true,
+          "required": true
+        }
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "key": "statute_pdf",
+      "label": "Statute (PDF)",
+      "enabled": true,
+      "required": true,
+      "accept": [
+        "application/pdf"
+      ]
+    },
+    {
+      "key": "registry_extract",
+      "label": "Registry Extract",
+      "enabled": true,
+      "required": true
+    }
+  ],
+  "budget": {
+    "min_grant": 1000,
+    "max_grant": 20000,
+    "categories": [
+      {
+        "key": "personnel",
+        "label": "Personnel",
+        "enabled": true,
+        "max_pct": 50
+      },
+      {
+        "key": "equipment",
+        "label": "Equipment",
+        "enabled": true
+      },
+      {
+        "key": "services",
+        "label": "Services",
+        "enabled": true
+      }
+    ]
+  },
+  "rubric": {
+    "criteria": [
+      {
+        "key": "relevance",
+        "label": "Relevance",
+        "enabled": true,
+        "weight": 0.3
+      },
+      {
+        "key": "impact",
+        "label": "Impact",
+        "enabled": true,
+        "weight": 0.3
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity",
+        "enabled": true,
+        "weight": 0.2
+      },
+      {
+        "key": "budget_quality",
+        "label": "Budget Quality",
+        "enabled": true,
+        "weight": 0.2
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+title,body,labels,milestone
+Foundations: Auth & NGO Profiles,Implement email+password auth with verification and NGO profile wizard (OIB/IBAN validation).,"type/feature,area/backend,priority/P1,status/backlog","Sprint 1 — Foundations"
+Foundations: Issuer tenancy,Implement Issuer model with scoping and RBAC (IssuerAdmin/CallOwner/Reviewer/Finance).,"type/feature,area/backend,priority/P1,status/backlog","Sprint 1 — Foundations"
+Call Designer v1,Schema storage (JSONB), toggles for sections/fields, required/optional, per-lot overrides, and preview.,"type/feature,area/frontend,priority/P1,status/backlog","Sprint 1 — Foundations"
+Public Calls Listing,Public browse/filter calls + detail page,"type/feature,area/frontend,priority/P2,status/backlog","Sprint 1 — Foundations"
+Application Wizard (draft/save/submit),Render forms from schema, autosave, completeness, attachment bundle, validation engine.,"type/feature,area/frontend,priority/P1,status/backlog","Sprint 2 — Applications"
+Attachments Service,Chunked uploads, type validation, signed URLs, virus scan.,"type/feature,area/backend,priority/P1,status/backlog","Sprint 2 — Applications"
+Budget Builder & Rules,Categories, caps, min/max grant, co-fin %, totals.,"type/feature,area/frontend,priority/P1,status/backlog","Sprint 2 — Applications"
+Eligibility Screening,Rules per call; bulk mark ineligible/eligible with reasons.,"type/feature,area/backend,priority/P2,status/backlog","Sprint 3 — Evaluation & Decision"
+Reviewer Assignment & Scoring UI,Assign reviewers; per-criterion weighted scoring; normalization; comments; COI.,"type/feature,area/frontend,priority/P1,status/backlog","Sprint 3 — Evaluation & Decision"
+Decision Generator & Publication,Rank list; decision PDF; publish results; notifications.,"type/feature,area/backend,priority/P1,status/backlog","Sprint 3 — Evaluation & Decision"

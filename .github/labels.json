@@ -1,0 +1,72 @@
+[
+  {
+    "name": "type/feature",
+    "color": "1D76DB",
+    "description": "New feature"
+  },
+  {
+    "name": "type/bug",
+    "color": "D93F0B",
+    "description": "Bug"
+  },
+  {
+    "name": "type/task",
+    "color": "0E8A16",
+    "description": "Implementation task"
+  },
+  {
+    "name": "type/doc",
+    "color": "5319E7",
+    "description": "Documentation"
+  },
+  {
+    "name": "area/frontend",
+    "color": "FBCA04",
+    "description": "Frontend"
+  },
+  {
+    "name": "area/backend",
+    "color": "7057FF",
+    "description": "Backend"
+  },
+  {
+    "name": "area/infrastructure",
+    "color": "BFD4F2",
+    "description": "Infra/DevOps"
+  },
+  {
+    "name": "priority/P0",
+    "color": "B60205",
+    "description": "Top priority"
+  },
+  {
+    "name": "priority/P1",
+    "color": "D93F0B",
+    "description": "High priority"
+  },
+  {
+    "name": "priority/P2",
+    "color": "FBCA04",
+    "description": "Medium priority"
+  },
+  {
+    "name": "status/backlog",
+    "color": "D4C5F9",
+    "description": "Backlog"
+  },
+  {
+    "name": "status/in-progress",
+    "color": "0E8A16",
+    "description": "In progress"
+  },
+  {
+    "name": "status/review",
+    "color": "C2E0C6",
+    "description": "In review"
+  },
+  {
+    "name": "status/blocked",
+    "color": "B60205",
+    "description": "Blocked"
+  }
+]
